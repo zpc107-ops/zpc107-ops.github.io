@@ -1,7 +1,7 @@
 ---
 title: Home
 ---
-# Real estate agent
+# Niagara agent
 
 [Privacy policy](privacy.html) | [Terms of use](terms.html)
 

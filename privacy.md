@@ -5,7 +5,7 @@ title: Privacy policy
 
 [Home](index.html) | [Terms of use](terms.html)
 
-This policy covers "Real estate agent", a private tool used only by its owner, on the owner's own Gmail account and computer.
+This policy covers "Niagara agent", a private tool used only by its owner, on the owner's own Gmail account and computer.
 
 ## Data it accesses
 

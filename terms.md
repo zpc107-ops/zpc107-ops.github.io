@@ -5,7 +5,7 @@ title: Terms of use
 
 [Home](index.html) | [Privacy policy](privacy.html)
 
-"Real estate agent" is a private, non-commercial tool. Only its owner is allowed to use it, with the owner's own Google account.
+"Niagara agent" is a private, non-commercial tool. Only its owner is allowed to use it, with the owner's own Google account.
 
 - The tool is provided as is, without any warranty.
 - Its summaries and drafts are written by AI and can contain mistakes. The owner checks them before acting on them or sending them.
